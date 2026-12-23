@@ -3,7 +3,7 @@
 
 package:
   name: r-ibd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ed3ce2496ee9520fc05fb64bb801668c65ead3b41cb68fce5bce019e54c20e84
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
